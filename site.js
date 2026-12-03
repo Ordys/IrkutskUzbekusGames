@@ -106,23 +106,23 @@
       const box = dialog.getBoundingClientRect();
       if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
     });
-    const teaser = select(".teaser-link");
-    if (teaser) {
-      teaser.setAttribute("aria-haspopup", "dialog");
-      teaser.addEventListener("click", (event) => {
+    const trailer = select(".trailer-link");
+    if (trailer) {
+      trailer.setAttribute("aria-haspopup", "dialog");
+      trailer.addEventListener("click", (event) => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        openCinema(teaser, "Шаурмичка от Давиджана · Тизер");
+        openCinema(trailer, "Шаурмичка от Давиджана · Трейлер");
         const video = document.createElement("video");
         video.controls = true;
         video.playsInline = true;
-        video.setAttribute("aria-label", "Тизер игры «Шаурмичка от Давиджана»");
+        video.setAttribute("aria-label", "Трейлер игры «Шаурмичка от Давиджана»");
         video.addEventListener("error", () => {
           if (!video.isConnected) return;
           screen.innerHTML = "<p>Не удалось загрузить видео. <a href='#story'>Посмотреть историю в кадрах</a></p>";
           screen.querySelector("a").addEventListener("click", () => dialog.close());
         }, {once: true});
-        video.src = teaser.href;
+        video.src = trailer.href;
         screen.append(video);
         video.play().catch(() => { /* The visitor can use the native play button. */ });
       });
