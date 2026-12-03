@@ -6,28 +6,8 @@
   let scroll;
   let mediaQueries;
   let returnTo;
-  let unmountTeaser;
-  let teaserBundle;
   let filmRequest;
   let filmUrl;
-
-  function loadTeaser() {
-    if (window.KioskTeaser) return Promise.resolve(window.KioskTeaser);
-    if (!teaserBundle) {
-      teaserBundle = new Promise((resolve, reject) => {
-        const script = document.createElement("script");
-        script.src = "assets/vendor/teaser.min.js";
-        script.onload = () => resolve(window.KioskTeaser);
-        script.onerror = () => {
-          teaserBundle = null;
-          script.remove();
-          reject(new Error("teaser"));
-        };
-        document.head.append(script);
-      });
-    }
-    return teaserBundle;
-  }
 
   function initGallery() {
     const shots = all(".hero-shot");
@@ -107,8 +87,6 @@
     select(".close-film").focus({preventScroll: true});
   }
   function stopFilm() {
-    unmountTeaser?.();
-    unmountTeaser = null;
     screen.querySelector("video")?.pause();
     screen.replaceChildren();
     filmRequest?.abort();
@@ -130,24 +108,23 @@
     });
     const teaser = select(".teaser-link");
     if (teaser) {
-      teaser.querySelector("span").textContent = "Смотреть тизер";
       teaser.setAttribute("aria-haspopup", "dialog");
-      teaser.addEventListener("click", async (event) => {
+      teaser.addEventListener("click", (event) => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         openCinema(teaser, "Шаурмичка от Давиджана · Тизер");
-        screen.innerHTML = "<p role='status'>Загрузка тизера…</p>";
-        const loading = screen.firstElementChild;
-        try {
-          const bundle = await loadTeaser();
-          if (!dialog.open || !loading.isConnected) return;
-          screen.replaceChildren();
-          unmountTeaser = bundle.mountTeaser(screen);
-        } catch {
-          if (!dialog.open || !loading.isConnected) return;
-          screen.innerHTML = "<p>Не удалось открыть тизер. <a href='#story'>Посмотреть историю в кадрах</a></p>";
+        const video = document.createElement("video");
+        video.controls = true;
+        video.playsInline = true;
+        video.setAttribute("aria-label", "Тизер игры «Шаурмичка от Давиджана»");
+        video.addEventListener("error", () => {
+          if (!video.isConnected) return;
+          screen.innerHTML = "<p>Не удалось загрузить видео. <a href='#story'>Посмотреть историю в кадрах</a></p>";
           screen.querySelector("a").addEventListener("click", () => dialog.close());
-        }
+        }, {once: true});
+        video.src = teaser.href;
+        screen.append(video);
+        video.play().catch(() => { /* The visitor can use the native play button. */ });
       });
     }
     const studioFilm = select("#studio-film");
