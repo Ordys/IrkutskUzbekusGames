@@ -1,0 +1,16 @@
+{
+  "name": "davidjan-site-teaser",
+  "private": true,
+  "scripts": {
+    "build": "esbuild teaser.jsx --bundle --minify --format=iife --global-name=KioskTeaser --outfile=../assets/vendor/teaser.min.js"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

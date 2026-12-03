@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru" class="game-page" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c171e">
+  <meta name="description" content="Шаурмичка от Давиджана — игра от первого лица. Посмотрите историю Влада, загляните за прилавок и скачайте игру для Windows.">
+  <title>Шаурмичка от Давиджана — Игра для Windows</title>
+  <link rel="icon" href="assets/art/studio-icon.png">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="mast">
+ <div class="frame mast-inner">
+  <a class="brand" href="studio.html" aria-label="Иркутск Узбекус Геймс, страница студии"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Иркутск Узбекус <b>Геймс</b></span></a>
+  <nav aria-label="Основная навигация">
+    <a href="index.html" aria-current="page">Об игре</a>
+    <a href="#story">История</a>
+    <a href="#shift">Смена</a>
+    <a href="studio.html">Студия</a>
+  </nav>
+  <a class="mast-get" href="https://disk.yandex.ru/d/XMhUdl-8dfjPfw" target="_blank" rel="noopener noreferrer" aria-label="Скачать игру с Яндекс Диска (в новой вкладке)"><span class="download-icon" aria-hidden="true">↓</span><span>Скачать игру</span></a>
+ </div>
+</header>
+<main id="main">
+ <section class="frame hero" aria-labelledby="game-title">
+  <figure class="street-figure">
+   <div class="street-window">
+    <div class="hero-shot current" data-shot="Влад у киоска"><div class="street-set"><img class="street-img" src="assets/art/street.webp" width="1343" height="941" alt="Мокрая улица между магазином DNS и освещённым киоском" fetchpriority="high"><img class="cook" src="assets/art/david.webp" width="178" height="184" alt=""><img class="customer" src="assets/art/vlad.webp" width="549" height="642" alt="Влад с шаурмой в руке"></div></div>
+    <div class="hero-shot" data-shot="Давид у вертела" hidden><img src="assets/art/grill.webp" alt="Давид срезает курицу с вертела" width="1672" height="941"></div>
+    <div class="hero-shot" data-shot="Окно выдачи" hidden><img src="assets/art/kiosk.webp" alt="В красном киоске через дорогу горит свет" width="1672" height="941"></div>
+    <span class="photo-corner tl"></span><span class="photo-corner br"></span>
+    <span class="scene-tag"><i></i> Из игры</span>
+   </div>
+   <figcaption class="shot-bar"><span class="shot-counter" aria-hidden="true"><strong>01</strong> / 03</span><span id="shot-label" aria-live="polite">Влад у киоска</span><span class="shot-nav js-only"><button type="button" data-step="-1" aria-label="Предыдущий кадр">‹</button><button type="button" data-step="1" aria-label="Следующий кадр">›</button></span></figcaption>
+  </figure>
+  <div class="hero-copy">
+   <p class="eyebrow"><span class="rule"></span> Симулятор от первого лица</p>
+   <h1 id="game-title">Шаурмичка<br><em>от Давиджана</em></h1>
+   <p class="lead">Смена Влада закончилась. У Давида ещё горит свет. Загляните в киоск, встаньте за прилавок и приготовьте шаурму для своих.</p>
+   <div class="cta-row"><a class="button primary" href="https://disk.yandex.ru/d/XMhUdl-8dfjPfw" target="_blank" rel="noopener noreferrer" aria-label="Скачать для Windows с Яндекс Диска (в новой вкладке)"><i class="windows-icon" aria-hidden="true"></i>Скачать для Windows</a><a class="button secondary teaser-link" href="#story"><i class="play-icon" aria-hidden="true"></i><span>К истории</span></a></div>
+   <div class="release-note">Яндекс Диск <span>·</span> Русский язык</div>
+   <details class="install"><summary>Как запустить игру</summary><p>В папке «Игра» на Яндекс Диске выберите файл «Шаурмичка от Давиджана — 03.12.2026.exe», нажмите «Скачать» и откройте его на компьютере. Для игрового окна нужен Microsoft Edge WebView2 Runtime.</p></details>
+  </div>
+ </section>
+ <section class="editorial story" id="story"><div class="frame">
+  <div class="section-top"><div><p class="eyebrow"><span class="rule"></span> Вступительный комикс</p><h2>После смены <em>в DNS</em></h2></div><p class="aside-text">У Влада есть знакомый маршрут домой. Сегодня по дороге он встретит Давида.</p></div>
+  <div class="story-strip">
+    <figure><div class="photo"><img src="assets/art/after-work.webp" width="1672" height="941" loading="lazy" alt="Влад в оранжевой футболке опирается на прилавок DNS"></div><figcaption><h3>Последний покупатель ушёл</h3><p>Влад накидывает куртку поверх оранжевой футболки и выходит на улицу.</p></figcaption></figure>
+    <figure><div class="photo"><img src="assets/art/wave.webp" width="1672" height="941" loading="lazy" alt="Давид машет рукой из освещённого окна киоска"></div><figcaption><h3>Через дорогу горит свет</h3><p>Давид замечает знакомого, поднимает руку и берётся за заказ.</p></figcaption></figure>
+    <figure><div class="photo"><img src="assets/art/bite.webp" width="1672" height="941" loading="lazy" alt="На улице Влад пробует шаурму"></div><figcaption><h3>Первый укус</h3><p>Шуршит бумага. Тёплый лаваш, соус и хруст овощей — ровно то, что нужно после смены.</p></figcaption></figure>
+  </div>
+ </div></section>
+ <section class="frame shift" id="shift">
+  <div class="shift-copy"><p class="eyebrow"><span class="rule"></span> Как проходит смена</p><h2>По ту сторону<br><em>прилавка</em></h2>
+   <p class="body-copy">Дослушайте гостя, примите деньги и отсчитайте сдачу. Чек останется перед глазами, пока вы собираете заказ.</p>
+   <ol class="service-list"><li>Возьмите лаваш и начинку по чеку.</li><li>Заверните шаурму и положите на гриль.</li><li>Снимите горячий свёрток и отдайте гостю.</li></ol>
+  </div>
+  <div class="register-set"><img src="assets/art/wrap.webp" width="1672" height="941" loading="lazy" alt="Давид заворачивает начинку в лаваш"><article class="ticket" aria-label="Пример чека"><div class="ticket-head"><span>Заказ № 001</span><span>Киоск</span></div><h3>Одна шаурма</h3><dl class="ticket-lines"><div><dt>Лаваш</dt><dd>28 ₽</dd></div><div><dt>Курица</dt><dd>87 ₽</dd></div><div><dt>Томаты ×2</dt><dd>44 ₽</dd></div><div><dt>Соус</dt><dd>13 ₽</dd></div><div><dt>Сыр</dt><dd>34 ₽</dd></div></dl><div class="ticket-total">Итого <b>206 ₽</b></div></article></div>
+ </section>
+ <section class="ledger editorial"><div class="frame ledger-grid">
+  <div><p class="eyebrow"><span class="rule"></span> Итоги смены</p><h2>Что останется<br><em>в кассе?</em></h2><p class="body-copy">Из выручки вычитаются продукты и электричество. Термокожух гриля стоит 1 400 ₽ и снижает расход на обжарку с 8 до 2 ₽ за порцию.</p></div>
+  <div class="ledger-panel"><h3>Расчёт смены</h3><p class="ledger-intro">Для заказа на 206 ₽, без чаевых</p>
+   <div class="js-only ledger-controls"><label for="orders">Выдано заказов <output id="quantity" for="orders">1</output></label><input id="orders" type="range" min="1" max="16" value="1"><label class="check"><input type="checkbox" id="jacket"> Установлен термокожух</label></div>
+   <dl class="ledger-values"><div><dt>Выручка</dt><dd id="sales">206 ₽</dd></div><div><dt>Продукты</dt><dd id="cost">90 ₽</dd></div><div><dt>Электричество</dt><dd id="power">8 ₽</dd></div><div class="net"><dt>Прибыль за смену</dt><dd id="profit">108 ₽</dd></div></dl>
+  </div>
+ </div></section>
+ <aside class="frame studio-invite"><img src="assets/art/studio.webp" alt="" width="110" height="110" loading="lazy"><div><p class="eyebrow">Авторы игры</p><h2>Иркутск Узбекус Геймс</h2></div><a class="button secondary" href="studio.html">О студии</a></aside>
+</main>
+<footer class="footer"><div class="frame foot-inner">
+ <a class="foot-brand" href="studio.html">Иркутск Узбекус Геймс</a><a href="studio.html">О студии</a><a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+</div></footer>
+<dialog class="cinema" id="cinema" aria-labelledby="cinema-title" data-lenis-prevent><div class="cinema-head"><span id="cinema-title"></span><button type="button" class="close-film" aria-label="Закрыть просмотр">Закрыть <span aria-hidden="true">×</span></button></div><div class="screen" id="screen"></div></dialog>
+</body></html>
