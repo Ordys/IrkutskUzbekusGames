@@ -16,32 +16,113 @@
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
+
 <header class="mast">
- <div class="frame mast-inner">
-  <a class="brand" href="studio.html" aria-label="Иркутск Узбекус Геймс, страница студии"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Иркутск Узбекус <b>Геймс</b></span></a>
-  <nav aria-label="Основная навигация">
-    <a href="index.html">Об игре</a>
-    <a href="index.html#story">История</a>
-    <a href="index.html#shift">Смена</a>
-    <a href="studio.html" aria-current="page">Студия</a>
-  </nav>
-  <a class="mast-get" href="https://disk.yandex.ru/d/XMhUdl-8dfjPfw" target="_blank" rel="noopener noreferrer" aria-label="Скачать игру с Яндекс Диска (в новой вкладке)"><span class="download-icon" aria-hidden="true">↓</span><span>Скачать игру</span></a>
- </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="frame mast-inner">
+    <a class="brand" href="studio.html" aria-label="Иркутск Узбекус Геймс, страница студии">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Иркутск Узбекус <b>Геймс</b></span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="index.html">Об игре</a>
+      <a href="index.html#story">История</a>
+      <a href="index.html#craft">Сборка</a>
+      <a href="index.html#shift">Смена</a>
+      <a href="studio.html" aria-current="page">Студия</a>
+    </nav>
+    <a class="mast-get magnetic" href="https://disk.yandex.ru/d/XMhUdl-8dfjPfw" target="_blank" rel="noopener noreferrer" aria-label="Скачать игру с Яндекс Диска (в новой вкладке)">
+      <span class="download-icon" aria-hidden="true">↓</span><span>Скачать игру</span>
+    </a>
+  </div>
 </header>
+
 <main id="main">
- <section class="frame studio-hero"><div>
-  <p class="eyebrow"><span class="rule"></span> Авторы «Шаурмички от Давиджана»</p>
-  <h1>Иркутск<br><em>Узбекус</em><br>Геймс</h1>
-  <p class="lead">На нашей заставке — три портрета, киноплёнка и росчерк красной туши. А за ней начинается история маленького киоска.</p>
-  <a class="button studio-button" id="studio-film" href="assets/media/studio-intro.mp4"><i class="play-icon"></i>Смотреть заставку</a>
- </div><figure class="print"><div class="proof"><img src="assets/art/studio.webp" width="1254" height="1254" alt="Знак студии с тремя портретами, плёнкой и красной орбитой"></div><figcaption><span>Оригинальный коллаж студии</span><span>ИУГ</span></figcaption></figure></section>
- <section class="work editorial"><div class="frame work-grid"><a class="work-photo" href="index.html"><img src="assets/art/wave.webp" width="1672" height="941" loading="lazy" alt="Давид машет из киоска. Открыть страницу игры"><img class="poster-logo" src="assets/art/game-logo.webp" width="640" height="480" loading="lazy" alt=""></a><div><p class="eyebrow"><span class="rule"></span> Наша игра</p><h2>Шаурмичка<br><em>от Давиджана</em></h2><p class="body-copy">Знакомая улица по обе стороны прилавка. Влад идёт домой после работы, Давид готовит шаурму, а игрок принимает следующего гостя.</p><a class="button studio-button" href="index.html">Об игре</a></div></div></section>
- <section class="frame cutting"><div class="section-top"><div><p class="eyebrow"><span class="rule"></span> Музыка из игры</p><h2>В <em>монтажной</em></h2></div><p class="aside-text">У киоска есть своя музыкальная программа. Выполняйте заказы, чтобы открывать клипы в меню игры.</p></div>
-  <div class="cut-grid"><figure class="cut-photo"><img src="assets/art/grill.webp" alt="Давид у раскалённого вертела" width="1672" height="941" loading="lazy"></figure><dl class="tracklist"><div><dt>Гриль-Клуб <small>Давид и Владос</small></dt><dd>50 заказов</dd></div><div><dt>Гриль! <small>Давид и Владос</small></dt><dd>100 заказов</dd></div><div><dt>Буквы на гриле</dt><dd>150 заказов</dd></div></dl></div>
- </section>
+  <section class="frame studio-hero">
+    <div class="studio-copy">
+      <p class="eyebrow"><span class="rule"></span> Авторы «Шаурмички от Давиджана»</p>
+      <h1>Иркутск<br><em>Узбекус</em><br>Геймс</h1>
+      <p class="lead">На нашей заставке — три портрета, киноплёнка и росчерк красной туши. А за ней начинается история маленького киоска.</p>
+      <div class="cta-row">
+        <a class="button studio-button magnetic" id="studio-film" href="assets/media/studio-intro.mp4">
+          <i class="play-icon" aria-hidden="true"></i><span>Смотреть заставку</span>
+        </a>
+        <a class="button studio-outline magnetic" href="index.html">Перейти к игре</a>
+      </div>
+    </div>
+
+    <figure class="print">
+      <div class="proof" id="studio-proof">
+        <span class="orbit-ring" aria-hidden="true"></span>
+        <img src="assets/art/studio.webp" width="1254" height="1254" alt="Знак студии с тремя портретами, плёнкой и красной орбитой">
+      </div>
+      <figcaption><span>Оригинальный коллаж студии</span><span>ИУГ · 6,4 с</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="work editorial">
+    <div class="frame work-grid">
+      <a class="work-photo" href="index.html">
+        <img src="assets/art/wave.webp" width="1672" height="941" loading="lazy" alt="Давид машет из киоска. Открыть страницу игры">
+        <img class="poster-logo" src="assets/art/game-logo.webp" width="640" height="480" loading="lazy" alt="">
+      </a>
+      <div>
+        <p class="eyebrow"><span class="rule"></span> Наша игра</p>
+        <h2>Шаурмичка<br><em>от Давиджана</em></h2>
+        <p class="body-copy">Знакомая улица по обе стороны прилавка. Влад идёт домой после работы, Давид готовит шаурму, а игрок принимает следующего гостя.</p>
+        <div class="cta-row">
+          <a class="button studio-button magnetic" href="index.html">Об игре</a>
+          <a class="button studio-outline cinema-trigger magnetic" href="assets/media/motion.mp4" data-film-title="Шаурмичка от Давиджана · Motion-тизер">Motion-тизер</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame cutting">
+    <div class="section-top">
+      <div>
+        <p class="eyebrow"><span class="rule"></span> Музыка из игры</p>
+        <h2>В <em>монтажной</em></h2>
+      </div>
+      <p class="aside-text">У киоска есть своя музыкальная программа. Выполняйте заказы, чтобы открывать клипы в меню игры.</p>
+    </div>
+
+    <div class="cut-grid">
+      <figure class="cut-photo">
+        <img src="assets/art/grill.webp" alt="Давид у раскалённого вертела" width="1672" height="941" loading="lazy">
+      </figure>
+      <dl class="tracklist">
+        <div style="--prog: 33%">
+          <dt>Гриль-Клуб <small>Давид и Владос</small></dt>
+          <dd>50 заказов</dd>
+        </div>
+        <div style="--prog: 66%">
+          <dt>Гриль! <small>Давид и Владос</small></dt>
+          <dd>100 заказов</dd>
+        </div>
+        <div style="--prog: 100%">
+          <dt>Буквы на гриле <small>Финальный бис</small></dt>
+          <dd>150 заказов</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="frame foot-inner">
- <a class="foot-brand" href="studio.html">Иркутск Узбекус Геймс</a><a href="index.html">Об игре</a><a href="#top">Наверх <span aria-hidden="true">↑</span></a>
-</div></footer>
-<dialog class="cinema" id="cinema" aria-labelledby="cinema-title" data-lenis-prevent><div class="cinema-head"><span id="cinema-title"></span><button type="button" class="close-film" aria-label="Закрыть просмотр">Закрыть <span aria-hidden="true">×</span></button></div><div class="screen" id="screen"></div></dialog>
-</body></html>
+
+<footer class="footer">
+  <div class="frame foot-inner">
+    <a class="foot-brand" href="studio.html">Иркутск Узбекус Геймс</a>
+    <a href="index.html">Об игре</a>
+    <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<dialog class="cinema" id="cinema" aria-labelledby="cinema-title" data-lenis-prevent>
+  <div class="cinema-head">
+    <span id="cinema-title"></span>
+    <button type="button" class="close-film" aria-label="Закрыть просмотр">Закрыть <span aria-hidden="true">×</span></button>
+  </div>
+  <div class="screen" id="screen"></div>
+</dialog>
+</body>
+</html>
