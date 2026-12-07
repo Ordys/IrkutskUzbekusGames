@@ -5,3 +5,6 @@
 door.wav, wrap.wav, spark.wav, blade.wav, sauce.wav, bite.wav — RPG Sound Pack, artisticdude. CC0 1.0.
 https://opengameart.org/content/rpg-sound-pack
 https://creativecommons.org/publicdomain/zero/1.0/
+
+Motion-тизер (motion.mp4)
+Оригинальный саундтрек (120 BPM) и анимация по артам игры; использованы шумы RPG Sound Pack (CC0 1.0) и голосовые сэмплы Dialog vocal samples (CC0 1.0).
